@@ -1,5 +1,6 @@
 /.venv/
 /.tools/
+/gpu.local.json
 /node_modules/
 __pycache__/
 

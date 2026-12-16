@@ -11,3 +11,5 @@ description: Cria, pré-visualiza e renderiza composições locais com HyperFram
 4. Preserve os ajustes de duração, enquadramento e áudio entre a prévia e o render aprovado. Exporte intermediários em `work/` e a entrega em `output/`. Se a composição entrar numa edição com outros trechos, use a duração e o FPS do plano de edição ao renderizar.
 
 Use a seção de composições do [README](../../README.md) para os comandos de prévia e render. Consulte a [documentação do HyperFrames](https://hyperframes.heygen.com/quickstart) e a [documentação do Remotion](https://www.remotion.dev/docs/brownfield) para as opções de cada motor.
+
+Para codificar H.264 diretamente com FFmpeg, use o encoder e, quando aplicável, o dispositivo registrados em `gpu.local.json`. O `scripts/video.py` já aplica as opções automáticas de GPU aos renders compatíveis. [Aceleração por GPU no README](../../README.md#aceleração-por-gpu)
