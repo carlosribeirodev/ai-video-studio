@@ -1,0 +1,10 @@
+/.venv/
+/.tools/
+/node_modules/
+__pycache__/
+
+/input/
+/references/
+/library/
+/work/
+/output/
